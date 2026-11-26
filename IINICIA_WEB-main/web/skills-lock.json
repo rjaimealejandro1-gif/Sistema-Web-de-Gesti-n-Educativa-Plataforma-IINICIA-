@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "ux-heuristics": {
+      "source": "andresladino-design/simetrik-design-studio",
+      "sourceType": "github",
+      "skillPath": "ux-heuristics/SKILL.md",
+      "computedHash": "f5676ce84b0c55011c83d1a4c06de65921e97e316a8f9c7d9f8168950898604f"
+    },
+    "web-design-best-practices": {
+      "source": "ocastelblanco/web-development-skills",
+      "sourceType": "github",
+      "skillPath": "web-design-best-practices/SKILL.md",
+      "computedHash": "15f40fb1e05de78a532b2ceefac7c6a61a2ed426eb574a08a3f9d5a800f6f2dc"
+    }
+  }
+}

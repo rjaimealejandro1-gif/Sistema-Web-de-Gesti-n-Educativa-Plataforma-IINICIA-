@@ -1,0 +1,38 @@
+# Dependencias
+node_modules/
+**/node_modules/
+
+# Compilaciones y caché Next.js
+web/.next/
+web/out/
+.next/
+
+# Variables de entorno y secretos (NUNCA subir a GitHub)
+.env
+.env.local
+.env.*.local
+backend/.env
+web/.env.local
+**/.env
+**/.env.local
+
+# Archivos subidos por usuarios y datos locales temporales
+backend/uploads/*.pdf
+backend/data/admissions.json
+
+# Android / Gradle build artifacts
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+*.apk
+*.aab
+
+# IDEs y sistema operativo
+.idea/
+**/.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
